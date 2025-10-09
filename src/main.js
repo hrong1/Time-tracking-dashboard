@@ -34,7 +34,7 @@ function loadCard(data) {
         cardElement.id = cardName;
         
         // The image area
-        const imagePath = `../images/icon-${cardName}.svg`;
+        const imagePath = `./images/icon-${cardName}.svg`;
         const imgElement = document.createElement('img');
         imgElement.src = imagePath;
         imgElement.alt = `Icon for ${cardName}`;
@@ -45,7 +45,7 @@ function loadCard(data) {
         cardText.className = 'card-text';
 
         // card title
-        const cardtitle = document.createElement('h1');
+        const cardtitle = document.createElement('h2');
         cardtitle.textContent = cardData.title;
         cardtitle.className = 'card-title';
 
