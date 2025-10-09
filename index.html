@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style/style.css">
+  <title>Frontend Mentor | Time tracking dashboard</title>
+</head>
+
+<body>
+  <main>
+    <article class="report">
+      <section class="person-info">
+        <div class="info-card">
+          <img class="person-image" src="./images/image-jeremy.png" alt="the icon of jeremy">
+          <h1 class="report-name">
+            <p class="report-for">Report for</p>
+            Jeremy Robson
+          </h1>
+        </div>
+        <div id="timeframes-switch" class="time-switch">
+          <input type="radio" id="daily" name="timeframe" class="switch-input" value="daily">
+          <label for="daily" class="switch-label">Daily</label>
+
+          <input type="radio" id="weekly" name="timeframe" class="switch-input" value="weekly" checked>
+          <label for="weekly" class="switch-label">Weekly</label>
+
+          <input type="radio" id="monthly" name="timeframe" class="switch-input" value="monthly">
+          <label for="monthly" class="switch-label">Monthly</label>
+        </div>
+      </section>
+      <section id="card-container" class="card-container">
+        <noscript>Failed to load JS file</noscript>
+      </section>
+      
+    </article>
+  </main>
+  <script type="module" src="./src/main.js"></script>
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank" rel="noopener noreferrer">Frontend Mentor</a>. 
+    Coded by <a href="https://github.com/hrong1/Time-tracking-dashboard"
+    target="_blank" rel="noopener noreferrer">Haorong Rong</a>.
+  </footer>
+</body>
+</html>
