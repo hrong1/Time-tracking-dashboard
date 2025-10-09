@@ -39,7 +39,6 @@ body {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    align-items: left;
     border-radius: 0.5rem;
     overflow: hidden;
     background-color: var(--navy-900);
