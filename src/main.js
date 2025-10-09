@@ -34,7 +34,7 @@ function loadCard(data) {
         cardElement.id = cardName;
         
         // The image area
-        const imagePath = `./images/icon-${cardName}.svg`;
+        const imagePath = `./Time-tracking-dashboard/images/icon-${cardName}.svg`;
         const imgElement = document.createElement('img');
         imgElement.src = imagePath;
         imgElement.alt = `Icon for ${cardName}`;
